@@ -1,0 +1,16 @@
+# Core computation and data handling
+numpy
+pandas
+
+# Spatial data analysis
+geopandas
+rasterio
+shapely
+pyproj
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning / Spatial Stats (for KDE if processed in Python)
+scikit-learn
