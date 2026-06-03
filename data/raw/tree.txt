@@ -1,0 +1,63 @@
+❯ tree
+.
+├── alt
+│   ├── jogja_vertiport_alt.cpg
+│   ├── jogja_vertiport_alt.dbf
+│   ├── jogja_vertiport_alt.prj
+│   ├── jogja_vertiport_alt.qmd
+│   ├── jogja_vertiport_alt.shp
+│   └── jogja_vertiport_alt.shx
+├── building_footprint
+│   ├── buildings.cpg
+│   ├── buildings.dbf
+│   ├── buildings.prj
+│   ├── buildings.shp
+│   └── buildings.shx
+├── city_boundary
+│   ├── adm_kotaJogja.cpg
+│   ├── adm_kotaJogja.dbf
+│   ├── adm_kotaJogja.prj
+│   ├── adm_kotaJogja.qmd
+│   ├── adm_kotaJogja.shp
+│   └── adm_kotaJogja.shx
+├── hazard
+├── heritage
+│   ├── heritage.cpg
+│   ├── heritage.dbf
+│   ├── heritage.prj
+│   ├── heritage.shp
+│   └── heritage.shx
+├── poi
+│   ├── niaga.cpg
+│   ├── niaga.dbf
+│   ├── niaga.prj
+│   ├── niaga.shp
+│   ├── niaga.shx
+│   ├── pemerintahan.cpg
+│   ├── pemerintahan.dbf
+│   ├── pemerintahan.prj
+│   ├── pemerintahan.shp
+│   ├── pemerintahan.shx
+│   ├── stasiun.cpg
+│   ├── stasiun.dbf
+│   ├── stasiun.prj
+│   ├── stasiun.shp
+│   └── stasiun.shx
+├── preparation.qgz
+├── roads
+│   ├── jalan.cpg
+│   ├── jalan.dbf
+│   ├── jalan.prj
+│   ├── jalan.shp
+│   └── jalan.shx
+├── slope_demnas
+│   ├── dem_jogja.tif
+│   ├── dem_jogja.tif.aux.xml
+│   ├── raw_demnas
+│   │   ├── DEMNAS_1408-22_v1.0.tif
+│   │   ├── DEMNAS_1408-22_v1.0.tif.aux.xml
+│   │   ├── DEMNAS_1408-24_v1.0.tif
+│   │   └── DEMNAS_1408-24_v1.0.tif.aux.xml
+│   ├── slope_jogja.tif
+│   └── slope_jogja.tif.aux.xml
+└── zoning
